@@ -22,6 +22,11 @@ export default function Input({
   };
 
   return (
-    <input type="text" onChange={searchCountry} value={inputValue} />
+    <input
+      type="text"
+      onChange={searchCountry}
+      value={inputValue}
+      placeholder="Search for a country"
+    />
   );
 }
